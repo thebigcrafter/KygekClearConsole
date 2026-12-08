@@ -6,7 +6,7 @@
     "require-dev": {
         "friendsofphp/php-cs-fixer": "^3.17",
         "phpstan/phpstan": "^2.1",
-        "axolotl-pm/pocketmine-mp": "5.51.1"
+        "axolotl-pm/pocketmine-mp": "5.52.0"
     },
     "autoload": {
         "psr-4": {
@@ -15,5 +15,10 @@
     },
     "scripts": {
         "analyse": "vendor/bin/phpstan analyse -c phpstan.neon.dist"
+    },
+    "config": {
+        "platform": {
+            "php": "8.4"
+        }
     }
 }
